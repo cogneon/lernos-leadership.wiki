@@ -10,6 +10,8 @@ Ich habe mir überlegt, wie ich einen Leadership-Leitfaden aufbauen würde, wenn
 **Google Projekt Oxygen**
 Das [Projekt Oxygen von Google](https://rework.withgoogle.com/guides/managers-identify-what-makes-a-great-manager/steps/introduction/) hat untersucht, welche Eigenschaften die Manager von Google besonders erfolgreich machen.
 
+![](https://lh3.googleusercontent.com/QHnklPaN7UlXlR0-7EYtcVUTg0zTeGdtm7dqYm0Z1ubCX1FdSyxcHTQMGNPm4CfvOakEr6_1dTMlSmrOxtbT3QA=w1614)
+
 **Studie Führungskultur im Wandel**
 Die Kulturstudie [Führungskultur im Wandel](http://www.bmas.de/SharedDocs/Downloads/DE/PDF-Pressemitteilungen/inqa-monitor-fuehrungskultur-2014.pdf?__blob=publicationFile) hat anhand von 400 Tiefeninterviews untersucht, welche Wünsche Mitarbeiter und Führungskräfte an die Führung der Zukunft haben. Die zehn Kernaussagen zu guter Führung sind (S.6):
 
